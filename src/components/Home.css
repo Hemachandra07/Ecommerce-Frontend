@@ -1,0 +1,57 @@
+
+.home-page{
+    
+    height: 500px;
+}
+
+.imagemain{
+    height: 400px;
+    width: 1455px;
+    margin: 30px;
+}
+
+.product-types{
+    background-color: rgba(26, 8, 29, 0.403);
+    height: 400px;
+    display: flex;
+    align-items: center;
+
+}
+
+.type1{
+    
+    height: 300px;
+    width: 300px;
+    background-color: white;
+    margin-left: 30px;
+    text-align: center;
+   
+    
+}
+
+
+.type2{
+    height: 300px;
+    width: 300px;
+    background-color: white;
+    margin-left: 30px;
+    text-align: center;
+}
+.type3{
+    height: 300px;
+    width: 300px;
+    background-color: white;
+    margin-left: 30px;
+    text-align: center;
+}
+.type4{
+    height: 300px;
+    width: 300px;
+    background-color: white;
+    margin-left: 30px;
+    text-align: center;
+}
+.e1{
+    height: 100%;
+    width: 100%;
+}
